@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexisoft | Επικοινωνία</title>
+    <link rel="icon" type="image/x-icon" href="../Images/Favicon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+      .contact-form {
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        margin: auto;
+      }
+      .contact-form label {
+        font-weight: bold;
+        display: block;
+        margin: 15px 0 5px;
+      }
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+      .contact-form button {
+        background-color: #1b3a57;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+        display: block;
+        margin: 15px auto 0;
+      }
+      .contact-form button:hover {
+        background-color: #fcbf49;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <a href="index.html">
+            <img src="../Images/Favicon.svg" alt="Nexisoft Logo">
+          </a>
+        </div>
+        <ul>
+          <li><a href="index.html">Αρχική</a></li>
+          <li><a href="contact.html">Επικοινωνία</a></li>
+          <li><a href="services.html">Υπηρεσίες</a></li>
+          <li><a href="pricing.html">Τιμές</a></li>
+          <li><a href="about.html">Σχετικά</a></li>
+          <li><a href="jobs.html">Εργασία</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1 style="color: #2c89a0">Ελάτε σε επαφή μαζί μας</h1>
+        <p>
+          Συμπληρώστε την παρακάτω φόρμα και θα επικοινωνήσουμε άμεσα μαζί σας.
+        </p>
+        <img src="../Images/FormEpikoinonias.svg" alt="Επικοινωνία">
+        <p class="image-source">
+          Πηγή εικόνας: Δημιουργήθηκε στο Canva με άδεια χρήσης.
+        </p>
+      </section>
+      <section class="contact-form">
+        <h2>Φόρμα Επικοινωνίας</h2>
+        <form action="#" method="post">
+          <label for="name">Ονοματεπώνυμο:</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+          <label for="subject">Θέμα:</label>
+          <input type="text" id="subject" name="subject" required>
+          <label for="message">Μήνυμα:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit">Αποστολή</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>© 2025 Nexisoft. Όλα τα δικαιώματα διατηρούνται.</p>
+      <p>Email: info@nexisoft.gr | Τηλέφωνο: 2310 1234567</p>
+    </footer>
+  </body>
+</html>
